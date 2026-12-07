@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Установка Custom RNode</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head>
+<body class="bg-gray-900 text-gray-200 flex flex-col items-center justify-center min-h-screen font-sans">
+    <div class="bg-gray-800 p-10 rounded-xl shadow-2xl max-w-lg w-full text-center border border-gray-700">
+        <h1 class="text-3xl font-bold mb-4 text-white">Custom RNode Flasher</h1>
+        <p class="text-gray-400 mb-8">Подключите плату Heltec V4 и нажмите кнопку для прошивки.</p>
+        <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    </div>
+</body>
+</html>
